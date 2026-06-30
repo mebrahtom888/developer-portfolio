@@ -37,7 +37,7 @@ export default function About() {
             
             <div className="pt-6 grid grid-cols-2 gap-4">
               <div className="glass p-4 rounded-xl">
-                <p className="font-display font-bold text-3xl text-indigo-400 mb-1">2+</p>
+                <p className="font-display font-bold text-3xl text-indigo-400 mb-1">3+</p>
                 <p className="text-sm text-slate-400">Years Coding</p>
               </div>
               <div className="glass p-4 rounded-xl">
